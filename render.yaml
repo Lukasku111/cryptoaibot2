@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: cryptokingai-alerts
+    env: node
+    buildCommand: npm install
+    startCommand: npm run dev
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        fromEnv: TELEGRAM_BOT_TOKEN
+      - key: TELEGRAM_CHAT_ID
+        fromEnv: TELEGRAM_CHAT_ID
